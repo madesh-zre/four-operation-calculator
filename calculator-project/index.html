@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four-Operation Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Four operations</h1>
+  <label>First number <input id="a" type="text" inputmode="decimal" autocomplete="off"></label>
+  <label>Second number <input id="b" type="text" inputmode="decimal" autocomplete="off"></label>
+  <div id="operations">
+    <button data-op="+">Add</button>
+    <button data-op="-">Subtract</button>
+    <button data-op="*">Multiply</button>
+    <button data-op="/">Divide</button>
+  </div>
+  <p id="result" role="status"></p>
+</main>
+</body>
+</html>
